@@ -1,0 +1,68 @@
+{
+  "updated_utc": "2026-12-17 17:40 UTC",
+  "posture": {
+    "critical": 0,
+    "active_crisis": 0,
+    "elevated": 0,
+    "monitoring": 9
+  },
+  "world": [
+    {
+      "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+      "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+      "severity": "MONITORING"
+    },
+    {
+      "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+      "severity": "MONITORING"
+    },
+    {
+      "title": "Four states are suing AI giants. New Mexico's attorney general explains why",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
+      "severity": "MONITORING"
+    }
+  ],
+  "us": [
+    {
+      "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+      "severity": "MONITORING"
+    },
+    {
+      "title": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
+      "severity": "MONITORING"
+    },
+    {
+      "title": "'Walking soccer' keeps athletes on the field into old age",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
+      "severity": "MONITORING"
+    }
+  ],
+  "local": [
+    {
+      "title": "Taxes, 911 system among top concerns for county leaders",
+      "link": "https://thecurrentga.org/2026/12/16/taxes-911-system-among-top-concerns-for-county-leaders/",
+      "severity": "MONITORING"
+    },
+    {
+      "title": "Georgia will not enforce federal ban on hemp-derived drinks and other products",
+      "link": "https://thecurrentga.org/2026/12/16/georgia-will-not-enforce-federal-ban-on-hemp-derived-drinks-and-other-products/",
+      "severity": "MONITORING"
+    },
+    {
+      "title": "My smoke alarm expired like a carton of milk \u2013 your holiday gadgets don\u2019t have\u00a0to",
+      "link": "https://thecurrentga.org/2026/12/15/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "severity": "MONITORING"
+    }
+  ],
+  "weather": {
+    "location": "Midway, GA",
+    "temp": "61\u00b0F",
+    "short": "Sunny",
+    "wind": "2 mph W",
+    "alerts": [],
+    "detail": "Sunny, with a high near 61. West wind around 2 mph."
+  }
+}
