@@ -1,42 +1,42 @@
 {
-  "updated_utc": "2026-12-17 17:40 UTC",
+  "updated_utc": "2026-12-18 18:18 UTC",
   "posture": {
     "critical": 0,
     "active_crisis": 0,
     "elevated": 0,
-    "monitoring": 9
+    "monitoring": 12
   },
   "world": [
     {
-      "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
-      "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+      "title": "U.N. chief Ant\u00f3nio Guterres bids farewell 'deeply troubled by the state of our world'",
+      "link": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
       "severity": "MONITORING"
     },
     {
-      "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+      "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+      "link": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
       "severity": "MONITORING"
     },
     {
-      "title": "Four states are suing AI giants. New Mexico's attorney general explains why",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
+      "title": "After a rare glimpse inside Gaza, Jos\u00e9 Andr\u00e9s says reconstruction 'cannot wait'",
+      "link": "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account",
       "severity": "MONITORING"
     }
   ],
   "us": [
     {
-      "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+      "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
       "severity": "MONITORING"
     },
     {
-      "title": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
+      "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+      "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
       "severity": "MONITORING"
     },
     {
-      "title": "'Walking soccer' keeps athletes on the field into old age",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
+      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+      "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
       "severity": "MONITORING"
     }
   ],
@@ -52,17 +52,32 @@
       "severity": "MONITORING"
     },
     {
-      "title": "My smoke alarm expired like a carton of milk \u2013 your holiday gadgets don\u2019t have\u00a0to",
-      "link": "https://thecurrentga.org/2026/12/15/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "title": "\u2018We lost every future moment\u2019: Brian Thompson\u2019s family speaks at Mangione sentencing",
+      "link": "https://www.wjcl.com/article/we-lost-every-future-moment-brian-thompsons-family-speaks-at-mangione-sentencing/74745105",
+      "severity": "MONITORING"
+    },
+    {
+      "title": "Father gets life sentence for kidnapping 3-year-old and setting him on fire in Georgia",
+      "link": "https://www.wjcl.com/article/georgia-father-sentenced-kidnapping-fire/74745072",
+      "severity": "MONITORING"
+    },
+    {
+      "title": "Nick Townsend drops 22 points in Stanford's 92-80 win over Northern Colorado - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObVprTUdPdVZlc1kzZXlrU1BqNTBIWnZOd3dVZ3BqQ3prZEMtblJNazNfLVQ2aDBPcXF0SEJoNTMyVUkzWG5yRmIweG40QU1JaE5fMGdkSld1ak5vMzdSc0dwbWhadTd5NXZTM0xKVl9BTlJON3l3Z0tBLXN1Y2tudi01dGhjeDMxV1RJSFNhendRM0QybS1jX0Z3MDM5eEM3akJKVFlsWTBNWXZaRlZIdHB0ZlZnN1MzVVJFamZfVnctdFpwTlFuUm4zbXA5NjRjbDlva0t0RQ?oc=5",
+      "severity": "MONITORING"
+    },
+    {
+      "title": "Dallas\u2019 Plate Full of News: State Fair Specials Arrive, Bluebonnet & Thyme Opens, and Charlie\u2019s Is Coming - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNMk1HaEhtSTZvUmYxTWpqWjFQeTVKelAwR2hOTHpIZWRvVXhyUldwc25xSVd4QWdtR0gtZWI2OUVMU3VVTFRVWDJvTURYQzJvWEtYbThoZUxrRFVBUld4YXBqZFZJYmZGeVJFc3AtUTVINVdiN0hnMy1PcFVoXzB1LWpOaU9XVlNsbXBMWTd1UmZDM2F1Z0wxMjZ6Uy1rVEZpQ09iRWNBWGdOQ3hNMExGRFJadHhJRzVmT0tJV2JYRzJFcEloeTVudUlVWlJvY3Nvd01HUGhxbUJSZ25kR19TN2lsZjJ3dl8tcUlYc21nQ2hxc0tzd3JCQTkxN1E4dG13c0I4U1FpMlJRc0F1QklN?oc=5",
       "severity": "MONITORING"
     }
   ],
   "weather": {
     "location": "Midway, GA",
-    "temp": "61\u00b0F",
+    "temp": "62\u00b0F",
     "short": "Sunny",
-    "wind": "2 mph W",
+    "wind": "3 mph NE",
     "alerts": [],
-    "detail": "Sunny, with a high near 61. West wind around 2 mph."
+    "detail": "Sunny. High near 62, with temperatures falling to around 55 in the afternoon. Northeast wind around 3 mph."
   }
 }
