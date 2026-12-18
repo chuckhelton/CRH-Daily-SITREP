@@ -11,7 +11,11 @@ HEADERS = {"User-Agent": "CatbirdRoadHub-SITREP/1.0 (github-pages-dashboard)"}
 RSS_FEEDS = {
     "world": "https://feeds.npr.org/1004/rss.xml",       # NPR World
     "us": "https://feeds.npr.org/1003/rss.xml",          # NPR US
-    "local": "https://thecurrentga.org/feed/",           # The Current GA (Coastal GA)
+    "local": [
+        "https://thecurrentga.org/feed/",                # The Current GA
+        "https://www.wjcl.com/topstories-rss",           # WJCL Savannah
+        "https://news.google.com/rss/search?q=Midway+GA+OR+%22Liberty+County%22+site:newsbreak.com&hl=en-US&gl=US&ceid=US:en",  # NewsBreak via Google News
+    ],
 }
 
 def fetch_url(url, as_json=False):
@@ -20,7 +24,7 @@ def fetch_url(url, as_json=False):
         data = resp.read()
         return json.loads(data.decode("utf-8")) if as_json else data
 
-def fetch_rss(url, limit=3):
+def fetch_rss(url, limit=2):
     items = []
     try:
         raw = fetch_url(url)
@@ -76,7 +80,11 @@ def fetch_weather():
 def main():
     world = fetch_rss(RSS_FEEDS["world"], limit=3)
     us = fetch_rss(RSS_FEEDS["us"], limit=3)
-    local = fetch_rss(RSS_FEEDS["local"], limit=3)
+
+    local = []
+    for url in RSS_FEEDS["local"]:
+        local.extend(fetch_rss(url, limit=2))
+
     weather = fetch_weather()
 
     critical = sum(1 for a in weather["alerts"] if a["severity"] in ("Extreme", "Severe"))
