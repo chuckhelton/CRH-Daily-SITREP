@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-18 18:18 UTC",
+  "updated_utc": "2026-12-19 17:48 UTC",
   "posture": {
     "critical": 0,
     "active_crisis": 0,
@@ -8,76 +8,76 @@
   },
   "world": [
     {
+      "title": "As in-laws take their property, these widows have no time to mourn",
+      "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+      "severity": "MONITORING"
+    },
+    {
+      "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
+      "link": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
+      "severity": "MONITORING"
+    },
+    {
       "title": "U.N. chief Ant\u00f3nio Guterres bids farewell 'deeply troubled by the state of our world'",
       "link": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
-      "severity": "MONITORING"
-    },
-    {
-      "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
-      "link": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
-      "severity": "MONITORING"
-    },
-    {
-      "title": "After a rare glimpse inside Gaza, Jos\u00e9 Andr\u00e9s says reconstruction 'cannot wait'",
-      "link": "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account",
       "severity": "MONITORING"
     }
   ],
   "us": [
     {
-      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-      "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+      "title": "Congress passes first farm bill in eight years, updating subsidies for farmers",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6085592/congress-passes-first-farm-bill-in-eight-years-updating-subsidies-for-farmers",
       "severity": "MONITORING"
     },
     {
-      "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-      "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+      "title": "High fuel costs are eating into city budgets, which has a domino effect",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
       "severity": "MONITORING"
     },
     {
-      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
-      "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+      "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
+      "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
       "severity": "MONITORING"
     }
   ],
   "local": [
     {
-      "title": "Taxes, 911 system among top concerns for county leaders",
-      "link": "https://thecurrentga.org/2026/12/16/taxes-911-system-among-top-concerns-for-county-leaders/",
+      "title": "Liberty County planners propose data center ordinance",
+      "link": "https://thecurrentga.org/2026/12/19/liberty-county-planners-propose-data-center-ordinance/",
       "severity": "MONITORING"
     },
     {
-      "title": "Georgia will not enforce federal ban on hemp-derived drinks and other products",
-      "link": "https://thecurrentga.org/2026/12/16/georgia-will-not-enforce-federal-ban-on-hemp-derived-drinks-and-other-products/",
+      "title": "Georgia will have to change makeup of election boards after state Supreme Court ruling",
+      "link": "https://thecurrentga.org/2026/12/19/georgia-will-have-to-change-makeup-of-election-boards-after-state-supreme-court-ruling/",
       "severity": "MONITORING"
     },
     {
-      "title": "\u2018We lost every future moment\u2019: Brian Thompson\u2019s family speaks at Mangione sentencing",
-      "link": "https://www.wjcl.com/article/we-lost-every-future-moment-brian-thompsons-family-speaks-at-mangione-sentencing/74745105",
+      "title": "A look inside the Rhode Island factory that creates the White House ornament",
+      "link": "https://www.wjcl.com/article/rhode-island-factory-creates-white-house-ornament/74749915",
       "severity": "MONITORING"
     },
     {
-      "title": "Father gets life sentence for kidnapping 3-year-old and setting him on fire in Georgia",
-      "link": "https://www.wjcl.com/article/georgia-father-sentenced-kidnapping-fire/74745072",
+      "title": "We found Black Friday discounts during Amazon's 'super' sale",
+      "link": "https://www.wjcl.com/article/amazon-super-saturday-sunday-sale/74743782",
+      "severity": "MONITORING"
+    },
+    {
+      "title": "Rome News-Tribune's Home Page - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZVUtKb2hIRVlHYmZuUEo0dzdQOUF5LVdWbTNrV3A4cUVPbjEzdGV3WDFzQ1JkNmVuWFpFRmdsNW0xRHRDYjVmZURGaDRtU1FSOHcwY3UwdzgzMVpvOElqcl91VQ?oc=5",
       "severity": "MONITORING"
     },
     {
       "title": "Nick Townsend drops 22 points in Stanford's 92-80 win over Northern Colorado - NewsBreak: Local News & Alerts",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObVprTUdPdVZlc1kzZXlrU1BqNTBIWnZOd3dVZ3BqQ3prZEMtblJNazNfLVQ2aDBPcXF0SEJoNTMyVUkzWG5yRmIweG40QU1JaE5fMGdkSld1ak5vMzdSc0dwbWhadTd5NXZTM0xKVl9BTlJON3l3Z0tBLXN1Y2tudi01dGhjeDMxV1RJSFNhendRM0QybS1jX0Z3MDM5eEM3akJKVFlsWTBNWXZaRlZIdHB0ZlZnN1MzVVJFamZfVnctdFpwTlFuUm4zbXA5NjRjbDlva0t0RQ?oc=5",
       "severity": "MONITORING"
-    },
-    {
-      "title": "Dallas\u2019 Plate Full of News: State Fair Specials Arrive, Bluebonnet & Thyme Opens, and Charlie\u2019s Is Coming - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNMk1HaEhtSTZvUmYxTWpqWjFQeTVKelAwR2hOTHpIZWRvVXhyUldwc25xSVd4QWdtR0gtZWI2OUVMU3VVTFRVWDJvTURYQzJvWEtYbThoZUxrRFVBUld4YXBqZFZJYmZGeVJFc3AtUTVINVdiN0hnMy1PcFVoXzB1LWpOaU9XVlNsbXBMWTd1UmZDM2F1Z0wxMjZ6Uy1rVEZpQ09iRWNBWGdOQ3hNMExGRFJadHhJRzVmT0tJV2JYRzJFcEloeTVudUlVWlJvY3Nvd01HUGhxbUJSZ25kR19TN2lsZjJ3dl8tcUlYc21nQ2hxc0tzd3JCQTkxN1E4dG13c0I4U1FpMlJRc0F1QklN?oc=5",
-      "severity": "MONITORING"
     }
   ],
   "weather": {
     "location": "Midway, GA",
-    "temp": "62\u00b0F",
+    "temp": "59\u00b0F",
     "short": "Sunny",
-    "wind": "3 mph NE",
+    "wind": "6 to 9 mph NW",
     "alerts": [],
-    "detail": "Sunny. High near 62, with temperatures falling to around 55 in the afternoon. Northeast wind around 3 mph."
+    "detail": "Sunny, with a high near 59. Northwest wind 6 to 9 mph."
   }
 }
