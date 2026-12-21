@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-20 17:53 UTC",
+  "updated_utc": "2026-12-21 21:48 UTC",
   "posture": {
     "critical": 0,
     "active_crisis": 0,
@@ -8,76 +8,76 @@
   },
   "world": [
     {
-      "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-      "link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+      "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+      "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
       "severity": "MONITORING"
     },
     {
-      "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-      "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+      "title": "3 people survive U.S. strike on boat in Eastern Pacific",
+      "link": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
       "severity": "MONITORING"
     },
     {
-      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-      "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+      "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
+      "link": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
       "severity": "MONITORING"
     }
   ],
   "us": [
     {
-      "title": "Somerville, Mass., is hosting a 'Seinfeld'-style Festivus celebration",
-      "link": "https://www.npr.org/2026/12/20/nx-s1-6071900/somerville-mass-is-hosting-a-seinfeld-style-festivus-celebration",
+      "title": "2026: The images that stayed with us",
+      "link": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
       "severity": "MONITORING"
     },
     {
-      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-      "link": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+      "title": "The lawsuits are starting. When could we see more Epstein files?",
+      "link": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
       "severity": "MONITORING"
     },
     {
-      "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
-      "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+      "title": "U.S. Soccer names Roberto Mart\u00ednez as head coach of the men's national team",
+      "link": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
       "severity": "MONITORING"
     }
   ],
   "local": [
+    {
+      "title": "Gallery: Visual journalist documents 2026 across Coastal Georgia",
+      "link": "https://thecurrentga.org/2026/12/21/gallery-visual-journalist-documents-2026-across-coastal-georgia/",
+      "severity": "MONITORING"
+    },
     {
       "title": "Effingham Superior Court hears another challenge to Dillie\u2019s candidacy",
       "link": "https://thecurrentga.org/2026/12/19/effingham-superior-court-hears-another-challenge-to-dillies-candidacy/",
       "severity": "MONITORING"
     },
     {
-      "title": "Election deniers scramble to keep hold over Georgia\u2019s election board before Democrats take office",
-      "link": "https://thecurrentga.org/2026/12/19/election-deniers-scramble-to-keep-hold-over-georgias-election-board-before-democrats-take-office/",
+      "title": "The Trump administration shakes up national parks and wildlife service after deep staff cuts",
+      "link": "https://www.wjcl.com/article/trump-national-park-service-staff-cuts/74763700",
       "severity": "MONITORING"
     },
     {
-      "title": "'A house of cards': Experts say the US healthcare system is not prepared for a major calamity",
-      "link": "https://www.wjcl.com/article/healthcare-system-preparation-major-calamity-covid/74751760",
+      "title": "Raffle tickets end Dec. 22 for a Savannah car giveaway",
+      "link": "https://www.wjcl.com/article/grainger-savannah-car-raffle-200-club/74760968",
       "severity": "MONITORING"
     },
     {
-      "title": "'I understand the frustration': Vance confronts rowdy crowd as Republicans grapple with party's future",
-      "link": "https://www.wjcl.com/article/vance-confronts-crowd-tpusa-conference-midterm/74752469",
+      "title": "Marcus Millender scores 20 on 7-of-10 shooting, Georgia beats Gardner-Webb 71-50 - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTlVGVm1qOVhuWDBQR0FiMzZoTnlucTUzbjRrQndTdlBCdm9GSUJWODlQQzNIRUtraEVmcE5jc1BTVEh4cmw4VEt0a0xmSExmQUVVWEplX3ppMTF1Mm1aX1hHOHJpQXFmRjJtQjlKelROa0lfWnhwbEs2b1UwQ002RjlBQWpSY1ZzME1wb1lIZmJmbmJiNUc0SDFKcUxab3JrY2Z6OEM3WlR3ODItWXJnQm5XTEIzWmdIUDUxXzNubGFqUzNldEE4TTJuQUdIWjRLeXcycnBLUUlERDcw?oc=5",
       "severity": "MONITORING"
     },
     {
       "title": "Isaiah Elohim scores 20, Butta Johnson adds 18 to lead Virginia Tech over UCF 69-68 - NewsBreak: Local News & Alerts",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTFU3V1dxMGotOVdrZEd1TzVFM2tmX3ZIcENHTnoyMmF6LWJVNXphNkRTTjQxZkpJX0xmeVVvNWg1aVRMWkJWMi11eFZTejNoX0cwRHBQMjg2bFlyVUk4Qm44QXRGazJOZFJBN0NjaTVWR3RKblNBVGJ1YUFXcE5meVlZLUV6UnhNa29oWlZwUTk3QTZWRGZMMXhpZ2oyOHE5cGcyWWZ5RmpsMTBBUmNwWGhqd05jMlhnZWJYY2RsZkRRQWpJWVhDTEVBamdJWE9WOXg1NGxiY2JWeUREOGRJ?oc=5",
       "severity": "MONITORING"
-    },
-    {
-      "title": "Neuse News Sports weekly sports schedule: Dec. 14\u201320 - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNamVBREFwVDZzMlB1NTFRaWVneWZRUWk0Umx4RDJ1SlU1VXdFd1c0Tm92cV9iM2Z0YXo5ajVjek5LUll1MFVzbmxYM2UwdE1DUHk4ZFk2TjlJcjBLbVJsNTIxMC1hSXdaZExrSkJKX2VJTUJTRXdkcVlQaTNWcmlSU0VlLS1RclUtWndoZXpUYjJhejdSVmhvVEdhcVpsVUpmVVhfQ1ZwVlI1cGd5WEFTUHNuU1VkX1ZE?oc=5",
-      "severity": "MONITORING"
     }
   ],
   "weather": {
     "location": "Midway, GA",
-    "temp": "57\u00b0F",
-    "short": "Partly Sunny",
-    "wind": "1 mph N",
+    "temp": "64\u00b0F",
+    "short": "Mostly Sunny",
+    "wind": "1 mph NW",
     "alerts": [],
-    "detail": "Partly sunny, with a high near 57. North wind around 1 mph."
+    "detail": "Mostly sunny, with a high near 64. Northwest wind around 1 mph."
   }
 }
