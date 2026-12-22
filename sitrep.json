@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-21 21:48 UTC",
+  "updated_utc": "2026-12-22 19:59 UTC",
   "posture": {
     "critical": 0,
     "active_crisis": 0,
@@ -8,76 +8,76 @@
   },
   "world": [
     {
-      "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-      "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+      "title": "As famine looms, the people of the world's youngest nation are losing hope",
+      "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
       "severity": "MONITORING"
     },
     {
-      "title": "3 people survive U.S. strike on boat in Eastern Pacific",
-      "link": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
+      "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+      "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
       "severity": "MONITORING"
     },
     {
-      "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
-      "link": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
+      "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+      "link": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
       "severity": "MONITORING"
     }
   ],
   "us": [
     {
-      "title": "2026: The images that stayed with us",
-      "link": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
+      "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
+      "link": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
       "severity": "MONITORING"
     },
     {
-      "title": "The lawsuits are starting. When could we see more Epstein files?",
-      "link": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
+      "title": "2028's presidential swing states could be larger after Democrats won big this year",
+      "link": "https://www.npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election",
       "severity": "MONITORING"
     },
     {
-      "title": "U.S. Soccer names Roberto Mart\u00ednez as head coach of the men's national team",
-      "link": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
+      "title": "Farmers express relief after passage of farm bill",
+      "link": "https://www.npr.org/2026/12/22/nx-s1-6087852/farmer-express-relief-after-passage-of-farm-bill",
       "severity": "MONITORING"
     }
   ],
   "local": [
+    {
+      "title": "Effingham judge quashes Dillie\u2019s state House election victory, reinstates Hitchens",
+      "link": "https://thecurrentga.org/2026/12/22/effingham-judge-quashes-dillies-state-house-election-victory-reinstates-hitchens/",
+      "severity": "MONITORING"
+    },
     {
       "title": "Gallery: Visual journalist documents 2026 across Coastal Georgia",
       "link": "https://thecurrentga.org/2026/12/21/gallery-visual-journalist-documents-2026-across-coastal-georgia/",
       "severity": "MONITORING"
     },
     {
-      "title": "Effingham Superior Court hears another challenge to Dillie\u2019s candidacy",
-      "link": "https://thecurrentga.org/2026/12/19/effingham-superior-court-hears-another-challenge-to-dillies-candidacy/",
+      "title": "Suspect jailed days after deadly Garden City shooting",
+      "link": "https://www.wjcl.com/article/garden-city-hickory-drive-homicide-arrest/74774032",
       "severity": "MONITORING"
     },
     {
-      "title": "The Trump administration shakes up national parks and wildlife service after deep staff cuts",
-      "link": "https://www.wjcl.com/article/trump-national-park-service-staff-cuts/74763700",
+      "title": "Memphis defensive lineman Xavier Miles dies after medical emergency at team facility",
+      "link": "https://www.wjcl.com/article/xavier-miles-memphis-football-dead-practice-facility/74773904",
       "severity": "MONITORING"
     },
     {
-      "title": "Raffle tickets end Dec. 22 for a Savannah car giveaway",
-      "link": "https://www.wjcl.com/article/grainger-savannah-car-raffle-200-club/74760968",
+      "title": "Knoebels' Arcade and Games Midway for Grown-Ups - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUmxJVF9uN1hBMGllQXJGQTc1blhrYmhZTGFsZ3hIaEZrUlk5VW5vakd4Mm12X2haT2RzZE9ibXNCMVpkVHRzdERuT2hMSlJtYWNFdmQwblFjTEgwTVVvZFBkNzl6UlIxQ1ZEcVZFSkpLYmVHT1FwRm9Wa3BvZTh6XzU5X1RzYjNIZEpOUjdGdmhoODFiaEY3NXNQTnBLNlg2bGNMS2VadE93NWZzT2dDanpn?oc=5",
       "severity": "MONITORING"
     },
     {
       "title": "Marcus Millender scores 20 on 7-of-10 shooting, Georgia beats Gardner-Webb 71-50 - NewsBreak: Local News & Alerts",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTlVGVm1qOVhuWDBQR0FiMzZoTnlucTUzbjRrQndTdlBCdm9GSUJWODlQQzNIRUtraEVmcE5jc1BTVEh4cmw4VEt0a0xmSExmQUVVWEplX3ppMTF1Mm1aX1hHOHJpQXFmRjJtQjlKelROa0lfWnhwbEs2b1UwQ002RjlBQWpSY1ZzME1wb1lIZmJmbmJiNUc0SDFKcUxab3JrY2Z6OEM3WlR3ODItWXJnQm5XTEIzWmdIUDUxXzNubGFqUzNldEE4TTJuQUdIWjRLeXcycnBLUUlERDcw?oc=5",
       "severity": "MONITORING"
-    },
-    {
-      "title": "Isaiah Elohim scores 20, Butta Johnson adds 18 to lead Virginia Tech over UCF 69-68 - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTFU3V1dxMGotOVdrZEd1TzVFM2tmX3ZIcENHTnoyMmF6LWJVNXphNkRTTjQxZkpJX0xmeVVvNWg1aVRMWkJWMi11eFZTejNoX0cwRHBQMjg2bFlyVUk4Qm44QXRGazJOZFJBN0NjaTVWR3RKblNBVGJ1YUFXcE5meVlZLUV6UnhNa29oWlZwUTk3QTZWRGZMMXhpZ2oyOHE5cGcyWWZ5RmpsMTBBUmNwWGhqd05jMlhnZWJYY2RsZkRRQWpJWVhDTEVBamdJWE9WOXg1NGxiY2JWeUREOGRJ?oc=5",
-      "severity": "MONITORING"
     }
   ],
   "weather": {
     "location": "Midway, GA",
-    "temp": "64\u00b0F",
+    "temp": "69\u00b0F",
     "short": "Mostly Sunny",
-    "wind": "1 mph NW",
+    "wind": "6 mph E",
     "alerts": [],
-    "detail": "Mostly sunny, with a high near 64. Northwest wind around 1 mph."
+    "detail": "Mostly sunny, with a high near 69. East wind around 6 mph."
   }
 }
