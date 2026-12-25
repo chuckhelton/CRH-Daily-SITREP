@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-24 19:38 UTC",
+  "updated_utc": "2026-12-25 19:25 UTC",
   "posture": {
     "critical": 0,
     "active_crisis": 0,
@@ -8,57 +8,57 @@
   },
   "world": [
     {
-      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+      "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
       "severity": "MONITORING"
     },
     {
-      "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-      "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+      "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
       "severity": "MONITORING"
     },
     {
-      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-      "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+      "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
+      "link": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
       "severity": "MONITORING"
     }
   ],
   "us": [
     {
-      "title": "A Deaf Santa helps Deaf children feel like part of their families' Christmas traditions",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6064016/a-deaf-santa-helps-deaf-children-feel-like-part-of-their-families-christmas-traditions",
+      "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+      "link": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
       "severity": "MONITORING"
     },
     {
-      "title": "Psychologist discusses the science behind nostalgia",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6080234/psychologist-discusses-the-science-behind-nostalgia",
+      "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+      "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
       "severity": "MONITORING"
     },
     {
-      "title": "Diesel falls below $5 a gallon for the first time in months",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
+      "title": "How 'love thy neighbor' became a political rallying cry",
+      "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
       "severity": "MONITORING"
     }
   ],
   "local": [
+    {
+      "title": "The art of community care: Improvement project brings new life to Frazier Homes play spaces",
+      "link": "https://thecurrentga.org/2026/12/24/the-art-of-community-care-improvement-project-brings-new-life-to-frazier-homes-play-spaces/",
+      "severity": "MONITORING"
+    },
     {
       "title": "Effingham judge quashes Dillie\u2019s state House election victory, reinstates Hitchens",
       "link": "https://thecurrentga.org/2026/12/22/effingham-judge-quashes-dillies-state-house-election-victory-reinstates-hitchens/",
       "severity": "MONITORING"
     },
     {
-      "title": "Gallery: Visual journalist documents 2026 across Coastal Georgia",
-      "link": "https://thecurrentga.org/2026/12/21/gallery-visual-journalist-documents-2026-across-coastal-georgia/",
+      "title": "AI helped discover a hidden world in our solar system \u2014 It may be just the beginning",
+      "link": "https://www.wjcl.com/article/ai-helped-discover-a-hidden-world-in-our-solar-system-it-may-be-just-the-beginning-space/74794234",
       "severity": "MONITORING"
     },
     {
-      "title": "Christmas Eve travelers face delayed flights and flooded roads",
-      "link": "https://www.wjcl.com/article/christmas-eve-travelers-face-delayed-flights/74791324",
-      "severity": "MONITORING"
-    },
-    {
-      "title": "At least 115 people killed in Congo during days of flooding",
-      "link": "https://www.wjcl.com/article/at-least-115-people-killed-flooding-congo/74791266",
+      "title": "Expert shares why it\u2019s important to get outside even during the winter",
+      "link": "https://www.wjcl.com/article/winter-outdoor-play-benefits-for-kids-and-adults/74794177",
       "severity": "MONITORING"
     },
     {
@@ -74,10 +74,10 @@
   ],
   "weather": {
     "location": "Midway, GA",
-    "temp": "68\u00b0F",
-    "short": "Rain Showers",
-    "wind": "12 mph W",
+    "temp": "46\u00b0F",
+    "short": "Sunny",
+    "wind": "5 to 8 mph NW",
     "alerts": [],
-    "detail": "Rain showers. Cloudy. High near 68, with temperatures falling to around 53 in the afternoon. West wind around 12 mph, with gusts as high as 23 mph. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible."
+    "detail": "Sunny, with a high near 46. Northwest wind 5 to 8 mph."
   }
 }
