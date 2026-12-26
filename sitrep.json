@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-25 19:25 UTC",
+  "updated_utc": "2026-12-26 18:17 UTC",
   "posture": {
     "critical": 0,
     "active_crisis": 0,
@@ -8,76 +8,76 @@
   },
   "world": [
     {
-      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-      "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
       "severity": "MONITORING"
     },
     {
-      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-      "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+      "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
       "severity": "MONITORING"
     },
     {
-      "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
-      "link": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
+      "title": "Boko Haram attack kills dozens of Chadian soldiers",
+      "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
       "severity": "MONITORING"
     }
   ],
   "us": [
     {
-      "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
-      "link": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+      "title": "Squeezed by tariffs and rising costs, farmers want Congress to rein in Trump",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6065502/squeezed-by-tariffs-and-rising-costs-farmers-want-congress-to-rein-in-trump",
       "severity": "MONITORING"
     },
     {
-      "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
-      "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+      "title": "How one family went from auto shop owners to environmental campaigners",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
       "severity": "MONITORING"
     },
     {
-      "title": "How 'love thy neighbor' became a political rallying cry",
-      "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
+      "title": "Faith leaders warn AI personhood would harm society",
+      "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
       "severity": "MONITORING"
     }
   ],
   "local": [
+    {
+      "title": "Water, fire, whales and a political wave: The Current staff\u2019s picks from 2026",
+      "link": "https://thecurrentga.org/2026/12/25/water-fire-whales-and-a-political-wave-the-current-staffs-picks-from-2026/",
+      "severity": "MONITORING"
+    },
     {
       "title": "The art of community care: Improvement project brings new life to Frazier Homes play spaces",
       "link": "https://thecurrentga.org/2026/12/24/the-art-of-community-care-improvement-project-brings-new-life-to-frazier-homes-play-spaces/",
       "severity": "MONITORING"
     },
     {
-      "title": "Effingham judge quashes Dillie\u2019s state House election victory, reinstates Hitchens",
-      "link": "https://thecurrentga.org/2026/12/22/effingham-judge-quashes-dillies-state-house-election-victory-reinstates-hitchens/",
+      "title": "South Korean president says nuclear submarine plan is advancing, but US fuel deal unresolved",
+      "link": "https://www.wjcl.com/article/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-us-fuel-deal-unresolved/74796284",
       "severity": "MONITORING"
     },
     {
-      "title": "AI helped discover a hidden world in our solar system \u2014 It may be just the beginning",
-      "link": "https://www.wjcl.com/article/ai-helped-discover-a-hidden-world-in-our-solar-system-it-may-be-just-the-beginning-space/74794234",
+      "title": "Pelvic floor problems, once shrouded in secrecy, affect millions of women",
+      "link": "https://www.wjcl.com/article/pelvic-floor-problems-affect-millions-of-women/74796174",
       "severity": "MONITORING"
     },
     {
-      "title": "Expert shares why it\u2019s important to get outside even during the winter",
-      "link": "https://www.wjcl.com/article/winter-outdoor-play-benefits-for-kids-and-adults/74794177",
+      "title": "Lions Await Amon-Ra St. Brown Rib Evaluation After Vikings Exit - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUHF3X1diamJRWnVkczZQRHVVM0lFLUtwaEpmaXpac3kxQkdRX2hyVWd1UHpiN2gwX2lsTWxmTHpoUTBnZUZsbXRKTXVueXc1UUl1Ulp3Slg0dlAwanRDZFZCejM4eFRkdWg4ak1uTjBGMFNaZF9rNXo0Y0hLVnFSMlpDNmtRVEZKWGtpR2hpbDBLeHgyUGQ4Z0xtb0UzUnlmQmxLY1BXcFkwbWdacUFrR3lpbHlYczZFai1LZUJCZmFVVWU5cTZTaDNYelM4amc?oc=5",
       "severity": "MONITORING"
     },
     {
-      "title": "Knoebels' Arcade and Games Midway for Grown-Ups - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUmxJVF9uN1hBMGllQXJGQTc1blhrYmhZTGFsZ3hIaEZrUlk5VW5vakd4Mm12X2haT2RzZE9ibXNCMVpkVHRzdERuT2hMSlJtYWNFdmQwblFjTEgwTVVvZFBkNzl6UlIxQ1ZEcVZFSkpLYmVHT1FwRm9Wa3BvZTh6XzU5X1RzYjNIZEpOUjdGdmhoODFiaEY3NXNQTnBLNlg2bGNMS2VadE93NWZzT2dDanpn?oc=5",
-      "severity": "MONITORING"
-    },
-    {
-      "title": "Pastrnak Scores Twice And Adds Two Assists As Bruins Build 6-0 Lead By End Of Second - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcFVVaHZ3dXRiRmZ6d2MzV2QzYzk3Ql9IUmNvMkM2MnJZU2tuRUJxS2VvdTZESy1mMDRHc0FtN21DR3FBMlRkTUhNdjQxeEZOb0Mwdk1TNFpCQnE5QnFLa0dkVVhGa1dNaV9uS1dRUGplaWpWSWxiZEc0dEdiSEtvMUdpWnlVNDBVdnZubmZIejUwdVdmQWphazlnaHBQSVVRejhqUWs5TEFNbnNrYVUyMk9IbG4ta1VxakJZNXJodkhvTmwycGRfWU9UMUtfVVE1aEtWaUxTaWo0UFlQZjFSVw?oc=5",
+      "title": "Shane Wright scores a third-period goal to lift the Predators to a 3-2 win over the Devils - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSC1OS0RzVm9odkQyWmNkLUVMSlY2SU5ncTJoTl9xUEFHV0RhdlFfMElFVG1qWFVpUzhORHFlOXZmeGZYcExLTFNfQUg0RDlUS1lyY0prZmhqbnZRekt6YVczZWZCYm9uQ0JEbDJjVUhYZUZoNWwwS0VoTE9vRi1yX0NkZUc0M1V5aU83blBvOEw0WVp6VklCak0xNVd1NVFWUFhoZUJtM1ZDM25DclpQdkVpQkFxUy1HbDRNZ3dNSHpWV2FqVWNlS2EtV1V3Y2tCcGtTWmJEVmJSbU1PSlNzNEQwNGxPYUktdGc?oc=5",
       "severity": "MONITORING"
     }
   ],
   "weather": {
     "location": "Midway, GA",
-    "temp": "46\u00b0F",
+    "temp": "57\u00b0F",
     "short": "Sunny",
-    "wind": "5 to 8 mph NW",
+    "wind": "2 mph NE",
     "alerts": [],
-    "detail": "Sunny, with a high near 46. Northwest wind 5 to 8 mph."
+    "detail": "Sunny, with a high near 57. Northeast wind around 2 mph."
   }
 }
