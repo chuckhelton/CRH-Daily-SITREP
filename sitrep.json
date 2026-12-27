@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-26 18:17 UTC",
+  "updated_utc": "2026-12-27 18:33 UTC",
   "posture": {
     "critical": 0,
     "active_crisis": 0,
@@ -8,57 +8,57 @@
   },
   "world": [
     {
-      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-      "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+      "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
       "severity": "MONITORING"
     },
     {
-      "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
-      "link": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
+      "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+      "link": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
       "severity": "MONITORING"
     },
     {
-      "title": "Boko Haram attack kills dozens of Chadian soldiers",
-      "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+      "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+      "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
       "severity": "MONITORING"
     }
   ],
   "us": [
     {
-      "title": "Squeezed by tariffs and rising costs, farmers want Congress to rein in Trump",
-      "link": "https://www.npr.org/2026/12/26/nx-s1-6065502/squeezed-by-tariffs-and-rising-costs-farmers-want-congress-to-rein-in-trump",
+      "title": "A police officer, ER nurse, and water production specialist on working the holidays",
+      "link": "https://www.npr.org/2026/12/27/nx-s1-6085629/a-police-officer-er-nurse-and-water-production-specialist-on-working-the-holidays",
       "severity": "MONITORING"
     },
     {
-      "title": "How one family went from auto shop owners to environmental campaigners",
-      "link": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+      "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
       "severity": "MONITORING"
     },
     {
-      "title": "Faith leaders warn AI personhood would harm society",
-      "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+      "title": "New documentary examines meaning of friendship and justice after wrongful conviction",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6043046-e1/new-documentary-examines-meaning-of-friendship-and-justice-after-wrongful-conviction",
       "severity": "MONITORING"
     }
   ],
   "local": [
+    {
+      "title": "Pathways Medicaid faces rising costs as more patients become eligible",
+      "link": "https://thecurrentga.org/2026/12/26/pathways-medicaid-faces-rising-costs-as-more-patients-become-eligible/",
+      "severity": "MONITORING"
+    },
     {
       "title": "Water, fire, whales and a political wave: The Current staff\u2019s picks from 2026",
       "link": "https://thecurrentga.org/2026/12/25/water-fire-whales-and-a-political-wave-the-current-staffs-picks-from-2026/",
       "severity": "MONITORING"
     },
     {
-      "title": "The art of community care: Improvement project brings new life to Frazier Homes play spaces",
-      "link": "https://thecurrentga.org/2026/12/24/the-art-of-community-care-improvement-project-brings-new-life-to-frazier-homes-play-spaces/",
+      "title": "'Avengers: Doomsday' fights off newcomers 'Jumanji' and 'Werwulf' at the box office",
+      "link": "https://www.wjcl.com/article/avengers-doomsday-fights-off-newcomers-jumanji-and-werwulf-at-the-box-office/74798698",
       "severity": "MONITORING"
     },
     {
-      "title": "South Korean president says nuclear submarine plan is advancing, but US fuel deal unresolved",
-      "link": "https://www.wjcl.com/article/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-us-fuel-deal-unresolved/74796284",
-      "severity": "MONITORING"
-    },
-    {
-      "title": "Pelvic floor problems, once shrouded in secrecy, affect millions of women",
-      "link": "https://www.wjcl.com/article/pelvic-floor-problems-affect-millions-of-women/74796174",
+      "title": "Brought back to life by CPR instructor, hockey player returns to the ice",
+      "link": "https://www.wjcl.com/article/roseville-hockey-player-saved-by-cpr-instructor/74798522",
       "severity": "MONITORING"
     },
     {
@@ -67,17 +67,17 @@
       "severity": "MONITORING"
     },
     {
-      "title": "Shane Wright scores a third-period goal to lift the Predators to a 3-2 win over the Devils - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSC1OS0RzVm9odkQyWmNkLUVMSlY2SU5ncTJoTl9xUEFHV0RhdlFfMElFVG1qWFVpUzhORHFlOXZmeGZYcExLTFNfQUg0RDlUS1lyY0prZmhqbnZRekt6YVczZWZCYm9uQ0JEbDJjVUhYZUZoNWwwS0VoTE9vRi1yX0NkZUc0M1V5aU83blBvOEw0WVp6VklCak0xNVd1NVFWUFhoZUJtM1ZDM25DclpQdkVpQkFxUy1HbDRNZ3dNSHpWV2FqVWNlS2EtV1V3Y2tCcGtTWmJEVmJSbU1PSlNzNEQwNGxPYUktdGc?oc=5",
+      "title": "Weber State Beats Northern Arizona 25\u201321 to Tie for Second in Big Sky - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObGhGeHA1MDlFcWZ2bS1fV01lT251YkdkMHNSTGVXSFFFV05JWEx3X2tmazl5Skt6QXhLaGdKYklVRDBxak1hTTA1ZUMweTlBUEIzX2x6U3FPUXVaSG85dzVMWTkyV1I0cUNhZV9sTUZJVWkyNHBzT20wdHNXOHRTdmQ5dzlfNVotZXN4b0diZVdOTGpTd1dXZ1d4UVctVkZqLUVYVDhvSm5IX3Z4Unp0MEMtSFRVVWtpdnYwLU44TVlkNjIzMU1Gc3hNMUc2UXp0?oc=5",
       "severity": "MONITORING"
     }
   ],
   "weather": {
     "location": "Midway, GA",
-    "temp": "57\u00b0F",
-    "short": "Sunny",
-    "wind": "2 mph NE",
+    "temp": "64\u00b0F",
+    "short": "Rain Showers",
+    "wind": "3 to 9 mph SW",
     "alerts": [],
-    "detail": "Sunny, with a high near 57. Northeast wind around 2 mph."
+    "detail": "Rain showers. Cloudy. High near 64, with temperatures falling to around 57 in the afternoon. Southwest wind 3 to 9 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
   }
 }
