@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-28 23:29 UTC",
+  "updated_utc": "2026-12-29 20:56 UTC",
   "posture": {
     "critical": 0,
     "active_crisis": 0,
@@ -8,35 +8,35 @@
   },
   "world": [
     {
-      "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
-      "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+      "title": "8,000-year-old cave art under threat from mining boom in Turkey",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
       "severity": "MONITORING"
     },
     {
-      "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
-      "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+      "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+      "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
       "severity": "MONITORING"
     },
     {
-      "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
-      "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+      "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+      "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
       "severity": "MONITORING"
     }
   ],
   "us": [
     {
-      "title": "Cuban-Americans react to U.S. airstrikes on Cuba",
-      "link": "https://www.npr.org/2026/12/28/nx-s1-6094093/cuban-americans-react-to-u-s-airstrikes-on-cuba",
+      "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
       "severity": "MONITORING"
     },
     {
-      "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
-      "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+      "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
       "severity": "MONITORING"
     },
     {
-      "title": "Crime keeps falling. Researchers are studying ways to keep it that way",
-      "link": "https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines",
+      "title": "With Rebirth, former New Orleans Saint Steve Gleason celebrates life in the face of ALS",
+      "link": "https://www.npr.org/2026/12/21/nx-s1-6022274/new-orleans-steve-gleason-rebirth-album",
       "severity": "MONITORING"
     }
   ],
@@ -52,13 +52,13 @@
       "severity": "MONITORING"
     },
     {
-      "title": "Who runs Cuba? Here's a look Inside the island\u2019s power structure",
-      "link": "https://www.wjcl.com/article/who-runs-cuba-explained/74805720",
+      "title": "Cause of death revealed for Boots Southerland, known for \u2018Yellowstone\u2019 and cowboy roles",
+      "link": "https://www.wjcl.com/article/cause-of-death-boots-southerland/74811460",
       "severity": "MONITORING"
     },
     {
-      "title": "Pooler police face questions after officer shoots injured foster dog",
-      "link": "https://www.wjcl.com/article/pooler-georgia-officer-shoots-injured-dog/74806439",
+      "title": "Did you get sick over the holidays? Here\u2019s what to know",
+      "link": "https://www.wjcl.com/article/did-you-get-sick-over-the-holidays-heres-what-to-know/74812291",
       "severity": "MONITORING"
     },
     {
@@ -67,17 +67,17 @@
       "severity": "MONITORING"
     },
     {
-      "title": "Clemson Rookie Shines with Another Impressive Game - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTmQzN0x1SXNxYUZ1NnVVTUowVXR2WnNmaEhoV05YM0VxbVMySEEtSjNtUE9CTm1RZ0xDdWRYYlRtekNKU3lEU2MtUmF2TlZXTXo2b0pUYXJqTEZoZC13cG5QdDhlUnFpM0dwR0lBQWxlUHpyOTBDVGk3N2FJcHlGS0VzODdKaHFzRnBVcUM2QkdPa3ZlM21Bd3AyY0poZmVEYTVPN29xOTNrMTlGQ1I5b05UQ2dSUEV1cEE?oc=5",
+      "title": "Sling Shot Social: West Midtown - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMGRGbmctNGRSRHdlSmJZc1BzUm85SXZfN0dsUVZKVEJSd0JpbjBuZ2lzYVdtOXRBdXVzdzN1YWYxRHY0cHJoX1RkWHZkZmtOQkY5cWdodUR6SmNqVGxjV3p4djkzTkU2YkI2UFJxdkZnWlA1ZkY5VmNKVW00QWJkZS1HdGZqSFllVXVPbHlfalBmOC1DSWV1b3hR?oc=5",
       "severity": "MONITORING"
     }
   ],
   "weather": {
     "location": "Midway, GA",
-    "temp": "35\u00b0F",
-    "short": "Mostly Clear",
-    "wind": "2 mph W",
+    "temp": "57\u00b0F",
+    "short": "Sunny",
+    "wind": "9 to 13 mph W",
     "alerts": [],
-    "detail": "Mostly clear, with a low around 35. West wind around 2 mph."
+    "detail": "Sunny, with a high near 57. West wind 9 to 13 mph, with gusts as high as 22 mph."
   }
 }
