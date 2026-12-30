@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-29 20:56 UTC",
+  "updated_utc": "2026-12-30 23:48 UTC",
   "posture": {
     "critical": 0,
     "active_crisis": 0,
@@ -8,57 +8,57 @@
   },
   "world": [
     {
-      "title": "8,000-year-old cave art under threat from mining boom in Turkey",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+      "title": "Cuban dissidents and human rights groups say government is cracking down",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6096087/cuban-dissidents-and-human-rights-groups-say-government-is-cracking-down",
       "severity": "MONITORING"
     },
     {
-      "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-      "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+      "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+      "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
       "severity": "MONITORING"
     },
     {
-      "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
-      "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+      "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+      "link": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
       "severity": "MONITORING"
     }
   ],
   "us": [
     {
-      "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
+      "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
       "severity": "MONITORING"
     },
     {
-      "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
+      "title": "California will ring in the New Year with heavy rain and snow",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
       "severity": "MONITORING"
     },
     {
-      "title": "With Rebirth, former New Orleans Saint Steve Gleason celebrates life in the face of ALS",
-      "link": "https://www.npr.org/2026/12/21/nx-s1-6022274/new-orleans-steve-gleason-rebirth-album",
+      "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+      "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
       "severity": "MONITORING"
     }
   ],
   "local": [
     {
-      "title": "Savannah mother faces eviction, legal battle over subsidized housing safety",
-      "link": "https://thecurrentga.org/2026/12/28/savannah-mother-faces-eviction-legal-battle-over-subsidized-housing-safety/",
+      "title": "Kemp gives former lawmakers new public roles",
+      "link": "https://thecurrentga.org/2026/12/30/kemp-gives-former-lawmakers-new-public-roles/",
       "severity": "MONITORING"
     },
     {
-      "title": "Georgia Supreme Court to hear Dillie disqualification appeal",
-      "link": "https://thecurrentga.org/2026/12/28/georgia-supreme-court-to-hear-dillie-disqualification-appeal/",
+      "title": "Several new state laws take effect Jan. 1",
+      "link": "https://thecurrentga.org/2026/12/30/several-new-state-laws-take-effect-jan-1/",
       "severity": "MONITORING"
     },
     {
-      "title": "Cause of death revealed for Boots Southerland, known for \u2018Yellowstone\u2019 and cowboy roles",
-      "link": "https://www.wjcl.com/article/cause-of-death-boots-southerland/74811460",
+      "title": "Colder weather to start 2027...when a freeze is possible for Southeast Georgia, Lowcountry",
+      "link": "https://www.wjcl.com/article/freezing-temperatures-possible-to-start-2027-in-the-savannah-area/74819845",
       "severity": "MONITORING"
     },
     {
-      "title": "Did you get sick over the holidays? Here\u2019s what to know",
-      "link": "https://www.wjcl.com/article/did-you-get-sick-over-the-holidays-heres-what-to-know/74812291",
+      "title": "From a new wild cat to a spider with a death trap, New species discoveries stunned the world in 2026",
+      "link": "https://www.wjcl.com/article/new-species-discovered-2026/74813097",
       "severity": "MONITORING"
     },
     {
@@ -74,10 +74,10 @@
   ],
   "weather": {
     "location": "Midway, GA",
-    "temp": "57\u00b0F",
-    "short": "Sunny",
-    "wind": "9 to 13 mph W",
+    "temp": "32\u00b0F",
+    "short": "Mostly Clear",
+    "wind": "1 mph N",
     "alerts": [],
-    "detail": "Sunny, with a high near 57. West wind 9 to 13 mph, with gusts as high as 22 mph."
+    "detail": "Mostly clear, with a low around 32. North wind around 1 mph."
   }
 }
