@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-31 20:39 UTC",
+  "updated_utc": "2027-01-01 20:58 UTC",
   "posture": {
     "critical": 0,
     "active_crisis": 0,
@@ -8,76 +8,76 @@
   },
   "world": [
     {
-      "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-      "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+      "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+      "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
       "severity": "MONITORING"
     },
     {
-      "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-      "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+      "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+      "link": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
       "severity": "MONITORING"
     },
     {
-      "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-      "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+      "title": "The year ahead: What the world can expect in 2027",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
       "severity": "MONITORING"
     }
   ],
   "us": [
     {
-      "title": "Georgia's Ocmulgee Mounds is the country's newest national park",
-      "link": "https://www.npr.org/2026/12/31/nx-s1-6076860/georgias-ocmulgee-mounds-is-the-countrys-newest-national-park",
+      "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
       "severity": "MONITORING"
     },
     {
-      "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-      "link": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+      "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
       "severity": "MONITORING"
     },
     {
-      "title": "There's more rain and snow for California as major winter storm peaks",
-      "link": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
+      "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
       "severity": "MONITORING"
     }
   ],
   "local": [
+    {
+      "title": "Survey: What\u2019s your 2027 priority for your legislators?",
+      "link": "https://thecurrentga.org/2027/01/01/survey-whats-your-2027-priority-for-your-legislators/",
+      "severity": "MONITORING"
+    },
     {
       "title": "Georgia has its first national park at the Ocmulgee Mounds in Macon",
       "link": "https://thecurrentga.org/2026/12/31/georgia-has-its-first-national-park-at-the-ocmulgee-mounds-in-macon/",
       "severity": "MONITORING"
     },
     {
-      "title": "Kemp gives former lawmakers new public roles",
-      "link": "https://thecurrentga.org/2026/12/30/kemp-gives-former-lawmakers-new-public-roles/",
+      "title": "Rose Bowl postponed until Saturday due to major rainstorm in Southern California",
+      "link": "https://www.wjcl.com/article/rose-bowl-game-postponed/74827496",
       "severity": "MONITORING"
     },
     {
-      "title": "Celestial events calendar: How to watch eclipses, supermoons and meteor showers in 2027",
-      "link": "https://www.wjcl.com/article/celestial-events-calendar-how-to-watch-eclipses-supermoons-and-meteor-showers-in-2027-space/74823958",
+      "title": "Savannah death probe underway after man fell down stairs at club",
+      "link": "https://www.wjcl.com/article/savannah-police-new-years-day-death-downtown-club/74827561",
       "severity": "MONITORING"
     },
     {
-      "title": "The \u2018sudden and extraordinary\u2019 injuries of popping a champagne bottle",
-      "link": "https://www.wjcl.com/article/sudden-extraordinary-injuries-popping-champagne-bottle/74824417",
+      "title": "Mike McCarthy Benches Debutant Will Howard Midway as T.J. Watt Shows Frustration After Steelers\u2019 Loss to Panthers - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOTVVDbFVDVUxwVXFLWGJPa1NHWkJhZGhRWG5pSlhhSWpDQ3hybGEwekcxODJRXy1ISThkYUJ2Smd5cHNfalZSdHExVXRwMWdVeVQzQmRuZlk5amh6T1E1S0pQMEw0QW12d0VFSXFhaHRjNTVydS1admpvOFVXa2NsamZsUkxnZ1lINTJ6eExUNVJDZlhVOU90TXBpRnZyUm9YQ2dEY0RtbjMwbGVuMkNCdWRGbFJMX0ZKU0stWFpRUGNPTTY3M3FMLVVnYUljSTV6ZUo2djlGVGlOSDV0ZzdSc25yUU1yN3EyLWxnWmIzZ0diN0tCaXpONkxqaWFUZzVJQjhSLTZLWnVLUFh6?oc=5",
       "severity": "MONITORING"
     },
     {
       "title": "Clemson Rookie Shines with Another Impressive Game - NewsBreak: Local News & Alerts",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTmQzN0x1SXNxYUZ1NnVVTUowVXR2WnNmaEhoV05YM0VxbVMySEEtSjNtUE9CTm1RZ0xDdWRYYlRtekNKU3lEU2MtUmF2TlZXTXo2b0pUYXJqTEZoZC13cG5QdDhlUnFpM0dwR0lBQWxlUHpyOTBDVGk3N2FJcHlGS0VzODdKaHFzRnBVcUM2QkdPa3ZlM21Bd3AyY0poZmVEYTVPN29xOTNrMTlGQ1I5b05UQ2dSUEV1cEE?oc=5",
       "severity": "MONITORING"
-    },
-    {
-      "title": "Lakers Announce Bad Luka Don\u010di\u0107 News Before 76ers Game - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMFRESFNYNlpwX3ptUElmV1Awcmh4MDFOTkFGLTloQ0NhN3N3NlllaHpIckFBcHY4amdoWk1TOHk1alVFN1Y2a3Bmc09IQ1hvSlp4M25BUHU4VVl1RmZfLXFXMFFHYW5KOEpxNG4ySjI5WUJEb2s5akRzTzVUMGFneTRxNGZhR0ZRSkhrUEduNklPdG4zMTlHS3hqVllGdWVneTlxNEhROFluWjFxUy1WdDB1VTRYSWFrLUtfSGlQWUU0M0U?oc=5",
-      "severity": "MONITORING"
     }
   ],
   "weather": {
     "location": "Midway, GA",
-    "temp": "56\u00b0F",
-    "short": "Sunny",
-    "wind": "3 mph NE",
+    "temp": "58\u00b0F",
+    "short": "Partly Sunny",
+    "wind": "1 mph N",
     "alerts": [],
-    "detail": "Sunny, with a high near 56. Northeast wind around 3 mph."
+    "detail": "Partly sunny, with a high near 58. North wind around 1 mph."
   }
 }
